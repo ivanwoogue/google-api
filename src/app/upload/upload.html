@@ -1,0 +1,20 @@
+<h1>Google Drive API Quickstart</h1>
+
+<!--Add buttons to initiate auth sequence and sign out-->
+@if (google.gapiInited() && google.gisInited()) {
+  @if (google.isSignedIn()) {
+    <div class="btn-group">
+      <button matButton="filled" (click)="google.signOut()">Sign Out</button>
+
+      <button matButton="filled" (click)="fileInput.click()">
+        Upload to apps folder
+      </button>
+      <input type="file" hidden #fileInput (change)="onFileSelected($event)" />
+    </div>
+  } @else {
+    <button matButton="filled" (click)="google.signIn()">Authorize</button>
+  }
+  <pre style="white-space: pre-wrap">{{ content() }}</pre>
+} @else {
+  <p>Google API was not loaded properly. Please refresh.</p>
+}

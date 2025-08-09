@@ -1,59 +1,29 @@
 # V20
+Using Angular version 20
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.5.
-
-## Development server
-
-To start a local development server, run:
-
+## Google Drive API Integration
+Installation:
 ```bash
-ng serve
+yarn install
+```
+Run the app
+```bash
+yarn start
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Using the API integration, we can connect to Google from Angular without any backend. This example shows a simple UI where users can:
+  1. Login to their Google account
+  2. Upload a file
+  3. Display the uploaded files
 
-## Code scaffolding
+Important:
+1. Set the environemnt variables in environment.development.ts
+2. Make sure the folder (set with FOLDER) is present at the root in your Google Drive
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
 
-```bash
-ng generate component component-name
-```
+References:
+[Quickstart with plain HTML and JS](https://developers.google.com/workspace/drive/api/quickstart/js)
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Not really used
+https://developers.google.com/workspace/drive/api/guides/manage-uploads#http_1
+https://developers.google.com/workspace/drive/api/reference/rest/v3#service:-googleapis.comdrivev3
